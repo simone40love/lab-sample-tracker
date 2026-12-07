@@ -1,0 +1,12 @@
+# Packed solution zips (we commit the unpacked source instead)
+*.zip
+# Power BI local cache
+powerbi/**/.pbi/cache.abf
+powerbi/**/.pbi/localSettings.json
+# Editor / OS
+.vscode/
+Thumbs.db
+.DS_Store
+# Secrets
+.env
+*.pfx
