@@ -8,6 +8,6 @@ $zip  = Join-Path $root 'LabSampleTracker.zip'
 
 & $pac org select --environment https://org0588a237.crm.dynamics.com/
 & $pac solution export --name LabSampleTracker --path $zip --overwrite
-& $pac solution unpack --zipfile $zip --folder (Join-Path $root 'solutions\LabSampleTracker') --allowDelete --allowWrite --processCanvasApps
+& $pac solution unpack --zipfile $zip --folder (Join-Path $root 'solutions\LabSampleTracker') --allowDelete --allowWrite
 Remove-Item $zip
 Write-Host "`nDone. Review with 'git status', then commit." -ForegroundColor Green
