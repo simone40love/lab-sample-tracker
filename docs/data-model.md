@@ -20,7 +20,7 @@ One sample can have many tests (e.g. pH and lead on the same water sample). One 
 | Sample Type | Choice | Water, Soil, Blood, Tissue, Other |
 | Source / Client | Text | Who submitted it |
 | Priority | Choice | Routine, Urgent, STAT |
-| Status | Choice | Received, In Testing, Awaiting Review, Approved, Rejected |
+| Sample Status (`lab_status`) | Choice | Received, In Testing, Awaiting Review, Approved, Rejected. Default Received. (Named "Sample Status" because every table already has a built-in read-only "Status" = Active/Inactive.) |
 | Received On | Date and time | Defaults to now |
 | Due Date | Date and time | Required when Priority = STAT (business rule) |
 | Approved On | Date and time | Set by flow on approval |
@@ -41,9 +41,9 @@ One sample can have many tests (e.g. pH and lead on the same water sample). One 
 ### Test (`lab_test`)
 | Display name | Type | Notes |
 |---|---|---|
-| Test Name | Text (primary name) | |
+| Test ID | Autonumber (primary name) | Format `T-{SEQNUM:6}` |
 | Sample | Lookup → Sample | Required |
-| Test Method | Lookup → Test Method | Required |
+| Test Method (`lab_testmethodref`) | Lookup → Test Method | Required |
 | Test Status | Choice | Pending, In Progress, Complete |
 | Assigned To | Lookup → User | |
 | Started On / Completed On | Date and time | |

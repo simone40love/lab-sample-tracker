@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_lab_result" />
+  <EntityRelationship Name="business_unit_lab_sample" />
+  <EntityRelationship Name="business_unit_lab_test" />
+  <EntityRelationship Name="business_unit_lab_testmethod" />
+  <EntityRelationship Name="lab_result_Test_lab_test" />
+  <EntityRelationship Name="lab_test_AssignedTo_systemuser" />
+  <EntityRelationship Name="lab_test_Sample_lab_sample" />
+  <EntityRelationship Name="lab_test_TestMethodRef_lab_testmethod" />
+  <EntityRelationship Name="lk_lab_result_createdby" />
+  <EntityRelationship Name="lk_lab_result_modifiedby" />
+  <EntityRelationship Name="lk_lab_sample_createdby" />
+  <EntityRelationship Name="lk_lab_sample_modifiedby" />
+  <EntityRelationship Name="lk_lab_test_createdby" />
+  <EntityRelationship Name="lk_lab_test_modifiedby" />
+  <EntityRelationship Name="lk_lab_testmethod_createdby" />
+  <EntityRelationship Name="lk_lab_testmethod_modifiedby" />
+  <EntityRelationship Name="owner_lab_result" />
+  <EntityRelationship Name="owner_lab_sample" />
+  <EntityRelationship Name="owner_lab_test" />
+  <EntityRelationship Name="owner_lab_testmethod" />
+  <EntityRelationship Name="team_lab_result" />
+  <EntityRelationship Name="team_lab_sample" />
+  <EntityRelationship Name="team_lab_test" />
+  <EntityRelationship Name="team_lab_testmethod" />
+  <EntityRelationship Name="user_lab_result" />
+  <EntityRelationship Name="user_lab_sample" />
+  <EntityRelationship Name="user_lab_test" />
+  <EntityRelationship Name="user_lab_testmethod" />
+</EntityRelationships>
