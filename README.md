@@ -17,9 +17,9 @@ A sample arrives at the lab, gets logged, goes through one or more tests, result
 | # | Component | Technology | Status |
 |---|-----------|------------|--------|
 | 1 | Data model: Samples, Tests, Results, Test Methods | Dataverse | ✅ |
-| 2 | Business rules (pass/fail, required fields) | Dataverse business rules | ⬜ |
-| 3 | Business process flow: Intake → Approval | Dataverse BPF | ⬜ |
-| 4 | Lab manager back-office app | Model-driven app | ⬜ |
+| 2 | Business rules (pass/fail, required fields) | Dataverse business rules | ✅ (see [known issues](docs/known-issues.md)) |
+| 3 | Business process flow: Intake → Approval | Dataverse BPF | ✅ |
+| 4 | Lab manager back-office app | Model-driven app | ✅ |
 | 5 | Technician app for logging samples and results | Canvas app (Power Fx, delegable queries) | ⬜ |
 | 6 | Notifications and automatic status changes | Power Automate cloud flows | ⬜ |
 | 7 | Sample volume and turnaround dashboard, embedded in the app | Power BI | ⬜ |

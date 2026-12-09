@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{352db95b-5bf3-f111-84eb-000d3a3b7ba8}" Name="Sample Lifecycle" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/SampleLifecycle-352DB95B-5BF3-F111-84EB-000D3A3B7BA8.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>lab_samplelifecycle</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <ModernFlowType>0</ModernFlowType>
+  <PrimaryEntity>lab_Sample</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1033" description="Sample Lifecycle" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{3d48943c-8f0d-4eae-bc1b-11c54e0f07d7}">
+      <label languagecode="1033" description="Intake " />
+    </steplabels>
+    <steplabels id="{91927068-51ac-4fa4-86d1-5cb32e25c71a}">
+      <label languagecode="1033" description="Priority" />
+    </steplabels>
+    <steplabels id="{7ae3ac45-0031-4c8b-903c-c0d920c48165}">
+      <label languagecode="1033" description="Source Client" />
+    </steplabels>
+    <steplabels id="{0b65c181-197b-4ef6-a1de-f89154870d8a}">
+      <label languagecode="1033" description="Received On" />
+    </steplabels>
+    <steplabels id="{0c526a3b-e524-4cad-99bf-5041baaae2cf}">
+      <label languagecode="1033" description="Sample Type" />
+    </steplabels>
+    <steplabels id="{40e10d3e-5236-4511-bdd2-c1bb061201e5}">
+      <label languagecode="1033" description="Testing " />
+    </steplabels>
+    <steplabels id="{060d3d34-e5cb-41b7-83b8-d8db7f466c77}">
+      <label languagecode="1033" description="Due Date" />
+    </steplabels>
+    <steplabels id="{52c3263e-b036-4808-b3ce-c22b2bc6febf}">
+      <label languagecode="1033" description="Review " />
+    </steplabels>
+    <steplabels id="{c1c60ed4-d1f7-4a91-98ef-7bab95832f53}">
+      <label languagecode="1033" description="Notes" />
+    </steplabels>
+    <steplabels id="{43c721f9-0b64-4bf5-8b82-82da81dbc7f7}">
+      <label languagecode="1033" description="Approval" />
+    </steplabels>
+    <steplabels id="{8d15277a-17f6-4203-95ee-7085b196a2aa}">
+      <label languagecode="1033" description="Sample Status" />
+    </steplabels>
+    <steplabels id="{83f6630e-a296-40b2-97a9-6cdf3c7ccf9a}">
+      <label languagecode="1033" description="Approved On" />
+    </steplabels>
+    <steplabels id="{333bd2d3-a9c4-4aa8-b791-9ea275944e17}">
+      <label languagecode="1033" description="Rejection Reason" />
+    </steplabels>
+  </labels>
+</Workflow>

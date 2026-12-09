@@ -5,7 +5,7 @@
     <IntroducedVersion>1.0</IntroducedVersion>
     <FormPresentation>1</FormPresentation>
     <FormActivationState>1</FormActivationState>
-    <form>
+    <form headerdensity="HighWithControls">
       <tabs>
         <tab verticallayout="true" id="{540e130f-4bd6-478a-8c94-c4732fe7e6f6}" IsUserDefined="1">
           <labels>
@@ -24,7 +24,7 @@
                         <labels>
                           <label description="Test ID" languagecode="1033" />
                         </labels>
-                        <control id="lab_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="lab_name" />
+                        <control id="lab_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="lab_name" disabled="true" />
                       </cell>
                     </row>
                     <row>
@@ -37,11 +37,112 @@
                     </row>
                   </rows>
                 </section>
+                <section name="null_section_3" id="953974d5-2a4a-4015-9a19-1ba121fe5a9d" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="New Section" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{4fd3d29b-53d4-4c2a-b8c0-82aa6911e9c8}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Sample" languagecode="1033" />
+                        </labels>
+                        <control id="lab_sample" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="lab_sample" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6a28da73-72e0-4eb3-8e9c-a0bb119ce36b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Test Method" languagecode="1033" />
+                        </labels>
+                        <control id="lab_testmethodref" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="lab_testmethodref" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ffd2d6c1-183f-4d6f-9ccf-ce336af491e6}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Test Status" languagecode="1033" />
+                        </labels>
+                        <control id="lab_teststatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="lab_teststatus" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{55ffcbd1-5b33-4042-8938-b4e978b6c2c3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Assigned To" languagecode="1033" />
+                        </labels>
+                        <control id="lab_assignedto" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="lab_assignedto" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{342ce40b-6311-476d-9fa8-8e739fa42de2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Started On" languagecode="1033" />
+                        </labels>
+                        <control id="lab_startedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="lab_startedon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{69b8188f-808b-440f-bbdf-e64cf3504c63}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Completed On " languagecode="1033" />
+                        </labels>
+                        <control id="lab_completedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="lab_completedon" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
               </sections>
             </column>
           </columns>
         </tab>
       </tabs>
+      <header id="{3ec737a6-81ed-487a-a01e-6c9d5637b5a4}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{a31482b3-833b-44f8-806a-95bc405a1897}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{b7626476-c8cc-4119-841b-25d8a1f3a8ab}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{932040f8-0367-4ee4-97f4-88526d9472af}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{4ea618ab-117a-4b39-88e8-966726fd7e3d}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{c9bcde92-b67a-488a-9dca-de9f451f81b6}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{6d334143-3b7e-40c6-807b-6b9306f49a0a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{f73fe3a4-b80d-4845-ac7a-816c5ea4812a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
     </form>
     <IsCustomizable>1</IsCustomizable>
     <CanBeDeleted>1</CanBeDeleted>

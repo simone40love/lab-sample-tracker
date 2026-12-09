@@ -5,7 +5,7 @@
     <IntroducedVersion>1.0</IntroducedVersion>
     <FormPresentation>1</FormPresentation>
     <FormActivationState>1</FormActivationState>
-    <form>
+    <form headerdensity="HighWithControls">
       <tabs>
         <tab verticallayout="true" id="{43f24f4b-276a-48cf-b8f7-76b624183356}" IsUserDefined="1">
           <labels>
@@ -37,11 +37,104 @@
                     </row>
                   </rows>
                 </section>
+                <section name="null_section_3" id="34835499-78fc-4365-9bf8-43ef8e5ff5df" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Method Details" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{3e466bf3-c0f7-46d3-b577-3088b592c384}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Method Code" languagecode="1033" />
+                        </labels>
+                        <control id="lab_methodcode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="lab_methodcode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7a507e1d-8abd-455a-af4c-8f574f62c97c}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Unit" languagecode="1033" />
+                        </labels>
+                        <control id="lab_unit" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="lab_unit" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{64ad2d30-88ed-4536-bdf6-62c9b1b68204}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Lower Limit" languagecode="1033" />
+                        </labels>
+                        <control id="lab_lowerlimit" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="lab_lowerlimit" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1fd5b7f2-2263-41a7-9461-6af3996cdfa4}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Upper Limit" languagecode="1033" />
+                        </labels>
+                        <control id="lab_upperlimit" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="lab_upperlimit" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2f266bd2-7e2d-4112-a067-3672173377dd}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Target Turnaround Hours " languagecode="1033" />
+                        </labels>
+                        <control id="lab_targetturnaroundhours" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="lab_targetturnaroundhours" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
               </sections>
             </column>
           </columns>
         </tab>
       </tabs>
+      <header id="{2884a6be-72cd-4784-b03b-83270c980f5f}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{6c3951f4-c217-4774-b1f1-c7332f8eef97}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{9d75a56f-c954-4d09-befb-49889148fbde}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{a5659b91-d38a-4187-94c7-8ebdadbf8c75}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{76af01e2-ba20-47ac-b3ed-5f2a4ed58985}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{4bfc5cb7-0535-4d54-8728-7c74b434f7ed}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{4773650f-1d1d-4c5f-9e82-5590fa5b01af}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{b1761790-2cdf-4845-a2bd-006266df9e45}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
     </form>
     <IsCustomizable>1</IsCustomizable>
     <CanBeDeleted>1</CanBeDeleted>
